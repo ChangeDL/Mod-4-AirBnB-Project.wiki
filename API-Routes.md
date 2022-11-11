@@ -1,4 +1,3 @@
-# AirBnB Clone
 
 ## API Documentation
 
