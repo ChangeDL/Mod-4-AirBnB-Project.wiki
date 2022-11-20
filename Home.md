@@ -8,4 +8,4 @@ Welcome to the Mod-4-AirBnB-Project wiki!
 
 * [React State Shape](https://github.com/ChangeDL/Mod-4-AirBnB-Project/wiki/Redux-State-Shape-(WIP))
 
-*[Heroku Live Site](https://airbnbcloneprojectaa.herokuapp.com/)
+*[Heroku Live Site](https://atmospherebreakfastnbed.herokuapp.com/)
